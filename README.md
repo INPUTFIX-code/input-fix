@@ -1,7 +1,7 @@
-# Click Before Frames (Geode)
+# INPUT FIX  (Geode)
 
 ## Keys
-6 cycle stage | 7 menu | F8 copy the console log | F9 open/close the in-game console | F10 path view | F11 forget this level's memory
+6 cycle stage | 7 menu | F8 copy the console log | U open/close the in-game console | F10 path view | F11 forget this level's memory
 
 Practice use only; do not use for verified or leaderboard runs.
 
